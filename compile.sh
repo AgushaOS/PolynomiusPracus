@@ -1,0 +1,1 @@
+g++ main.cpp -o run -lGL -lGLU -lglut && ./run && rm run
